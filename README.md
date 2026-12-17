@@ -16,6 +16,7 @@
 - 🌱 Currently learning Python, JavaScript, and Git
 - 🚀 Working towards becoming a software engineer
 - 🌐 Languages: Burmese, Japanese, and English
+- ✈️ Personal Goal: Visit all 47 prefectures of Japan
 
 ## 🛠️ Technologies & Tools
 
