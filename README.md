@@ -1,16 +1,60 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Nel Wai Yan Lin 👋</h1>
 
-<!--
-**Nelwaiyanlin/Nelwaiyanlin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Aspiring Software Engineer | Student in Japan</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Information Technology and Media Design student at Nippon Institute of Technology
+- 🌏 From Myanmar, currently living in Japan
+- 💻 Interested in Software Engineering and Web Development
+- 🌱 Currently learning Python, JavaScript, and Git
+- 🚀 Working towards becoming a software engineer
+- 🌐 Languages: Burmese, Japanese, and English
+
+## 🛠️ Technologies & Tools
+
+### Programming & Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+</p>
+
+## 📂 Projects
+
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| IMAT Academy | A learning platform for medical entrance exam preparation | HTML, CSS, JavaScript |
+| Study Diary | A study management application with progress tracking and rewards | HTML, CSS, JavaScript |
+| Python Game | A 2D platformer game | Python, Pygame |
+
+## 📚 Currently Learning
+
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Web Development
+- Git and GitHub
+
+## 🎯 Future Goals
+
+- Build applications that solve real-world problems
+- Contribute to open-source projects
+- Gain experience through software engineering internships
+- Become a globally competitive software engineer
+
+---
+
+<p align="center">
+  <i>Slow life, strong passion.</i>
+</p>
